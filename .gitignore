@@ -1,0 +1,10 @@
+# Claude agent folder (may contain credentials)
+.claude/
+
+# Common development files
+node_modules/
+dist/
+build/
+*.log
+.env
+.DS_Store
